@@ -11,6 +11,6 @@ Majora's Mask comienza con Link cabalgando a su yegua, a través de los Bosques 
 
 |Link | Skull Kid | 
 | ---|--- |
-|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|![](https://vignette.wikia.nocookie.net/zelda/images/3/37/Skull_Kid_MM.png/revision/latest/scale-to-width-down/295?cb=20141203164750&path-prefix=es)|
+|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|[![](https://vignette.wikia.nocookie.net/zelda/images/3/37/Skull_Kid_MM.png/revision/latest/scale-to-width-down/295?cb=20141203164750&path-prefix=es)](Pagina2)|
 
 
