@@ -17,11 +17,26 @@ Link sigue el rastro de su asaltante por una oscura y retorcida cueva hasta que 
 ### Máscaras y Transformaciones
 Las máscaras, que aparecen por primera vez y con apenas alguna utilidad en Ocarina of Time, juegan un papel mucho más importante en Majora's Mask. Hay 24 en total, algunas de las cuales son necesarias para avanzar en el juego. Algunas máscaras tienen un valor incalculable, pero muchas se han diseñado para ser útiles en determinadas situaciones, aunque algunas solo se utilizan una vez o dos veces.
 
-Tres máscaras especiales permiten a Link transformarse en diferentes razas: la Máscara Deku ![](https://pm1.narvii.com/6134/12558885cd688c3f5954f109796f7e6f276f85bb_128.jpg) transforma a Link en un Deku, la Máscara Goron ![](https://vignette.wikia.nocookie.net/zelda/images/0/07/M%C3%A1scara_de_Goron_Inventario_OoT3D.png/revision/latest?cb=20150629143538&path-prefix=es) le transforma en un Goron y la Máscara Zora ![](https://vignette.wikia.nocookie.net/zelda/images/2/2a/M%C3%A1scara_de_Zora_Inventario_OoT3D.png/revision/latest?cb=20150629224205&path-prefix=es) lo convierte en un Zora. 
+**Tres máscaras especiales** permiten a Link transformarse en diferentes razas: 
 
-Cada transformación otorga habilidades únicas: como un Deku, Link puede realizar ataques giratorios, disparar burbujas por su boca y saltar sobre el agua un número limitado de veces. Link también puede introducirse en Flores Deku desde la que se lanza al aire y puede flotar lentamente, además de que en el aire, puede tirar Nueces Deku a los enemigos desde arriba. Si bien en esta forma, Link es extremadamente vulnerable enemigos. 
+|**La Máscara Deku**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/DEKU2.png) |
+| ---|---|
+|**La Máscara Goron**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GORON3.png)|
+|**La Máscara Zora**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ZORA1.png)|
 
-La transformación Goron le permite a Link golpear enemigos con gran fuerza, pisar el suelo con su cuerpo enorme, y enroscarse en una bola y rodar a una velocidad rápida. El peso de Link como un Goron le hace hundirse inmediatamente al entrar en el agua, así como presionar los interruptores gigantes. 
 
-Como Zora, Link puede golpear y patear enemigos, disparar el bumerán (las aletas de sus brazos), y nadar rápidamente a través del agua. Muchas áreas del juego solo se pueden acceder mediante el uso de estas transformaciones.
+|**Habilidades**|**Transformación**|
+| ---|---|
+|Cada transformación otorga habilidades únicas: como un Deku, Link puede realizar **ataques giratorios**,  **disparar burbujas por su boca** y  **saltar sobre el agua** un número limitado de veces. Link también puede  **introducirse en Flores Deku** desde la que se lanza al aire y puede  **flotar lentamente**, además de que en el aire,  **puede tirar Nueces Deku** a los enemigos desde arriba. Si bien en esta forma, Link es extremadamente vulnerable enemigos. | ![](https://i.imgur.com/nHLGG.png)|
+|La transformación Goron le permite a Link **golpear enemigos con gran fuerza**, pisar el suelo con su cuerpo enorme, y **enroscarse en una bola y rodar a una velocidad rápida**. El peso de Link como un Goron **le hace hundirse inmediatamente al entrar en el agua**, así como **presionar los interruptores gigantes**. | ![](https://gamepedia.cursecdn.com/zelda_gamepedia_en/thumb/3/34/Goron_Link_3D.png/231px-Goron_Link_3D.png?version=08302a2450dc0aa2e5a39eb2a7a1b8ad)|
+|Como Zora, Link puede golpear y patear enemigos, **disparar el bumerán** (las aletas de sus brazos), y **nadar rápidamente a través del agua**. Muchas áreas del juego solo se pueden acceder mediante el uso de estas transformaciones.|![](https://gamepedia.cursecdn.com/zelda_gamepedia_en/thumb/9/9b/Zora_Link_3D.png/143px-Zora_Link_3D.png?version=a2f8f844bf00ed257f8c4d879201b2b2)|
+
+### Citas
+![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ODOLWA.png)- "Your friends... What kind of... people are they? I wonder... Do these people... think of you... as a friend? — **Child wearing Odolwa's mask** 
+
+![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/TWINMOLD.png)- "Your true face... What kind of... face is it? I wonder... The face under the mask... Is that... your true face? - **Child wearing Twinmold's mask**
+
+![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GYORG.png)- "The right thing...what is it? I wonder...if you do the right thing...does it make...everybody...happy? — **Child wearing Gyorg's mask**
+
+![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GOTH.png)- "What makes you happy? I wonder...what makes you happy...does it make...others happy, too? — **Child wearing Goht's mask**
 
