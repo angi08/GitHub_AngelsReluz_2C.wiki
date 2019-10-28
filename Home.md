@@ -32,11 +32,17 @@ Las máscaras, que aparecen por primera vez y con apenas alguna utilidad en Ocar
 |Como Zora, Link puede golpear y patear enemigos, **disparar el bumerán** (las aletas de sus brazos), y **nadar rápidamente a través del agua**. Muchas áreas del juego solo se pueden acceder mediante el uso de estas transformaciones.|![](https://gamepedia.cursecdn.com/zelda_gamepedia_en/thumb/9/9b/Zora_Link_3D.png/143px-Zora_Link_3D.png?version=a2f8f844bf00ed257f8c4d879201b2b2)|
 
 ### Citas
-![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ODOLWA.png)- "Your friends... What kind of... people are they? I wonder... Do these people... think of you... as a friend? — **Child wearing Odolwa's mask** 
 
-![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/TWINMOLD.png)- "Your true face... What kind of... face is it? I wonder... The face under the mask... Is that... your true face? - **Child wearing Twinmold's mask**
+>"Your friends... What kind of... people are they? I wonder... Do these people... think of you... as a friend? — **Child wearing Odolwa's mask** 
 
-![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GYORG.png)- "The right thing...what is it? I wonder...if you do the right thing...does it make...everybody...happy? — **Child wearing Gyorg's mask**
+>"Your true face... What kind of... face is it? I wonder... The face under the mask... Is that... your true face? - **Child wearing Twinmold's mask**
 
-![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GOTH.png)- "What makes you happy? I wonder...what makes you happy...does it make...others happy, too? — **Child wearing Goht's mask**
+>"The right thing...what is it? I wonder...if you do the right thing...does it make...everybody...happy? — **Child wearing Gyorg's mask**
 
+>"What makes you happy? I wonder...what makes you happy...does it make...others happy, too? — **Child wearing Goht's mask**
+
+
+
+|Odolwa's mask|Twinmold's mask|Gyorg's mask|Goht's mask|
+|---|---|---|---|
+|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ODOLWA.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/TWINMOLD.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GYORG.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GOTH.png)|
