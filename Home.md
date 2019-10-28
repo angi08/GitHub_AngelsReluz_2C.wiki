@@ -9,13 +9,15 @@ Majora's Mask comienza con Link cabalgando a su yegua, a través de los Bosques 
 
 ### Personajes Principales
 
-|Link | Skull Kid | 
-| ---|--- |
-|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|[![](https://vignette.wikia.nocookie.net/zelda/images/3/37/Skull_Kid_MM.png/revision/latest/scale-to-width-down/295?cb=20141203164750&path-prefix=es)](Pagina2)|
+|Link | Skull Kid | Happy Man Salesman|
+| ---|--- |---|
+|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|[![](https://vignette.wikia.nocookie.net/zelda/images/3/37/Skull_Kid_MM.png/revision/latest/scale-to-width-down/295?cb=20141203164750&path-prefix=es)](Pagina2)|![](https://vignette.wikia.nocookie.net/zelda/images/a/af/Artwork_Vendedor_M%C3%A1scara_Feliz_MM.png/revision/latest/scale-to-width-down/334?cb=20150118140729&path-prefix=es)|
 
 
 ### Descripción
-- **Skull Kid**
+- [**Skull Kid**](Pagina)
+- **Link**
+- **Happy Mask Salesman**
 
 
 
