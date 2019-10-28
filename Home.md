@@ -1,23 +1,27 @@
-![](https://gamepedia.cursecdn.com/zelda_gamepedia_en/thumb/b/b9/MM_logo.png/1200px-MM_logo.png)
+![](https://ih1.redbubble.net/image.432546140.5348/flat,1000x1000,075,f.jpg)
 
 ### Modo de Juego
 El modo de juego se centra en repetir el ciclo de tres días y en el empleo de varias máscaras, algunas de las cuales permiten a Link transformarse en distintos seres. Link aprende a tocar varias melodías con su ocarina, consiguiendo así una variedad de efectos como controlar el paso del tiempo o abrir pasajes hacia los cuatro templos, que contienen retos que Link debe superar.
 
 ### Sinopsis
 Majora's Mask comienza con Link cabalgando a su yegua, a través de los Bosques perdidos después de los eventos ocurridos en The Legend of Zelda: Ocarina of Time. Link, que tras volver a su época original partió en un viaje en busca de su hada Navi, es asaltado por un enmascarado Skull Kid junto a dos hadas hermanas, Taya y Tael, que le roban la Ocarina de Tiempo y se llevan a su yegua. Link los sigue y acaba cayendo por un profundo agujero oscuro. Al final del agujero, se vuelve a encontrar con el Skull Kid, que le transforma en un matorral 'Deku'. Tras esto, huye apresuradamente junto con Tael, pero dejando a Taya atrás, que no consigue alcanzarlos. Taya acuerda ayudar a Link a encontrar a su amigo Skull Kid para poder volver a reunirse con él y con su hermano.
-
+Link sigue el rastro de su asaltante por una oscura y retorcida cueva hasta que llega a la Torre del reloj de Termina. Allí conoce al Vendedor de Máscaras Felices, que confiesa que le ha estado siguiendo durante algún tiempo y que puede ayudarle a recuperar su forma habitual a cambio de que éste consiga la Máscara de Majora que el Skull Kid le robó. El Vendedor le aclara que se irá del pueblo en tres días, por lo que Link debe recuperar la máscara antes de ese tiempo. 
 
 ### Personajes Principales
 
 |Link | Skull Kid | Majora| Happy Man Salesman|
 | ---|--- |---|---|
-|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|[![](https://vignette.wikia.nocookie.net/zelda/images/3/37/Skull_Kid_MM.png/revision/latest/scale-to-width-down/295?cb=20141203164750&path-prefix=es)](Pagina2)|![](https://vignette.wikia.nocookie.net/zelda/images/6/68/M%C3%A1scara_de_Majora.png/revision/latest/scale-to-width-down/350?cb=20180716003126&path-prefix=es)|![](https://vignette.wikia.nocookie.net/zelda/images/a/af/Artwork_Vendedor_M%C3%A1scara_Feliz_MM.png/revision/latest/scale-to-width-down/334?cb=20150118140729&path-prefix=es)|
+|[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Pagina)|[![](http://pm1.narvii.com/6440/585b4cb6f787524b4a6594022783463855fe9a24_00.jpg)](Pagina2)|![](https://vignette.wikia.nocookie.net/zelda/images/6/68/M%C3%A1scara_de_Majora.png/revision/latest/scale-to-width-down/350?cb=20180716003126&path-prefix=es)|![](https://vignette.wikia.nocookie.net/zelda/images/a/af/Artwork_Vendedor_M%C3%A1scara_Feliz_MM.png/revision/latest/scale-to-width-down/334?cb=20150118140729&path-prefix=es)|
 
 
-### Descripción
-- [**Skull Kid**](Pagina)
-- **Link**
-- **Happy Mask Salesman**
+### Máscaras y Transformaciones
+Las máscaras, que aparecen por primera vez y con apenas alguna utilidad en Ocarina of Time, juegan un papel mucho más importante en Majora's Mask. Hay 24 en total, algunas de las cuales son necesarias para avanzar en el juego. Algunas máscaras tienen un valor incalculable, pero muchas se han diseñado para ser útiles en determinadas situaciones, aunque algunas solo se utilizan una vez o dos veces.
 
+Tres máscaras especiales permiten a Link transformarse en diferentes razas: la Máscara Deku ![](https://pm1.narvii.com/6134/12558885cd688c3f5954f109796f7e6f276f85bb_128.jpg) transforma a Link en un Deku, la Máscara Goron ![](https://vignette.wikia.nocookie.net/zelda/images/0/07/M%C3%A1scara_de_Goron_Inventario_OoT3D.png/revision/latest?cb=20150629143538&path-prefix=es) le transforma en un Goron y la Máscara Zora ![](https://vignette.wikia.nocookie.net/zelda/images/2/2a/M%C3%A1scara_de_Zora_Inventario_OoT3D.png/revision/latest?cb=20150629224205&path-prefix=es) lo convierte en un Zora. 
 
+Cada transformación otorga habilidades únicas: como un Deku, Link puede realizar ataques giratorios, disparar burbujas por su boca y saltar sobre el agua un número limitado de veces. Link también puede introducirse en Flores Deku desde la que se lanza al aire y puede flotar lentamente, además de que en el aire, puede tirar Nueces Deku a los enemigos desde arriba. Si bien en esta forma, Link es extremadamente vulnerable enemigos. 
+
+La transformación Goron le permite a Link golpear enemigos con gran fuerza, pisar el suelo con su cuerpo enorme, y enroscarse en una bola y rodar a una velocidad rápida. El peso de Link como un Goron le hace hundirse inmediatamente al entrar en el agua, así como presionar los interruptores gigantes. 
+
+Como Zora, Link puede golpear y patear enemigos, disparar el bumerán (las aletas de sus brazos), y nadar rápidamente a través del agua. Muchas áreas del juego solo se pueden acceder mediante el uso de estas transformaciones.
 
