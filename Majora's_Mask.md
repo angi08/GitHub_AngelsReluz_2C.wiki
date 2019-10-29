@@ -14,6 +14,6 @@
 
 ![](http://i0.wp.com/www.cgmeetup.net/home/wp-content/uploads/2016/11/Majoras-Mask-Terrible-Fate-by-EmberLab-15.jpg)
 
-## La historia de Majora's Mask en The Legend of Zelda Majora's Mask
+##  Legend of Zelda Majora's Mask
 [![](http://img.youtube.com/vi/vbMQfaG6lo8/0.jpg)](http://www.youtube.com/watch?v=vbMQfaG6lo8 "")
 
