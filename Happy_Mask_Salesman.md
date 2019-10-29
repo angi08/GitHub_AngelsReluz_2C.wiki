@@ -13,3 +13,6 @@
 |![](https://vignette.wikia.nocookie.net/zelda/images/9/9d/250px-Happy_Mask_Salesman_%28Majora%27s_Mask%29.png/revision/latest?cb=20100705201205&path-prefix=es)|En [**Majora's Mask**](home), el Vendedor de La Máscara Feliz tiene el papel más importante de sus apariciones en la saga. Es uno de los personajes principales del juego, las acciones del vendedor antes de los acontecimientos del juego cataliza la destrucción inminente de Términa, el punto focal de la historia del juego. En sus viajes para encontrar máscaras extrañas y poderosas, el Vendedor de La Máscara Feliz logró obtener la legendaria [**Mascara Majora**](Majora's_Mask). |
 
 ![](https://i.pinimg.com/originals/ca/dd/13/cadd13c0d6cd2dd602781ae945767257.jpg)
+
+##  Legend of Zelda Majora's Mask
+[![](http://img.youtube.com/vi/vbMQfaG6lo8/0.jpg)](http://www.youtube.com/watch?v=vbMQfaG6lo8 "")
