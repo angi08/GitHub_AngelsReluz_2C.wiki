@@ -9,7 +9,7 @@ Majora's Mask comienza con [**Link**](Link) cabalgando a su yegua, a través de 
 
 ### Personajes Principales
 
-|[**Link**](Link)| [**Skull Kid**](Skull_Kid) | [**Majora**](Majora's_Mask)| Happy Man Salesman|
+|[**Link**](Link)| [**Skull Kid**](Skull_Kid) | [**Majora**](Majora's_Mask)| Happy Mask Salesman|
 | ---|--- |---|---|
 |[![](https://vignette.wikia.nocookie.net/zelda/images/3/3a/Link_Artwork_3_%28Majora%27s_Mask%29.png/revision/latest/scale-to-width-down/190?cb=20170523124916&path-prefix=es)](Link)|[![](http://pm1.narvii.com/6440/585b4cb6f787524b4a6594022783463855fe9a24_00.jpg)](Skull_Kid)|![](https://vignette.wikia.nocookie.net/zelda/images/6/68/M%C3%A1scara_de_Majora.png/revision/latest/scale-to-width-down/350?cb=20180716003126&path-prefix=es)|![](https://vignette.wikia.nocookie.net/zelda/images/a/af/Artwork_Vendedor_M%C3%A1scara_Feliz_MM.png/revision/latest/scale-to-width-down/334?cb=20150118140729&path-prefix=es)|
 
