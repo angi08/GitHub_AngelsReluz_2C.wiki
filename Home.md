@@ -19,10 +19,10 @@ Las máscaras, que aparecen por primera vez y con apenas alguna utilidad en Ocar
 
 **Tres máscaras especiales** permiten a [**Link**](Link) transformarse en diferentes razas: 
 
-|**La Máscara Deku**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/DEKU2.png) |
+|**La Máscara Deku**| ![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/DEKU2.png) |
 | ---|---|
-|**La Máscara Goron**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GORON3.png)|
-|**La Máscara Zora**| ![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ZORA1.png)|
+|**La Máscara Goron**| ![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/GORON3.png)|
+|**La Máscara Zora**| ![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/ZORA1.png)|
 
 
 |**Habilidades**|**Transformación**|
@@ -45,4 +45,4 @@ Las máscaras, que aparecen por primera vez y con apenas alguna utilidad en Ocar
 
 |Odolwa's mask|Twinmold's mask|Gyorg's mask|Goht's mask|
 |---|---|---|---|
-|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/ODOLWA.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/TWINMOLD.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GYORG.png)|![](https://raw.githubusercontent.com/angi08/GitHub_AngelsReluz_2C/master/Images/GOTH.png)|
+|![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/ODOLWA.png)|![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/TWINMOLD.png)|![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/GYORG.png)|![](https://github.com/angi08/GitHub_AngelsReluz_2C/blob/master/Wikisource/GOTH.png)|
